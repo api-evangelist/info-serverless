@@ -1,7 +1,7 @@
 ---
-title: Camoufox MCP started answering
-link: https://neuronto.com/publishers/t33n-software
-published: '2026-11-28'
+title: io.github.justadityaraj/slack-lists-mcp started answering
+link: https://neuronto.com/publishers/io.github.justadityaraj
+published: '2026-12-06'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto
 domain: neuronto.com

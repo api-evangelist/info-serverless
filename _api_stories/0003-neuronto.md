@@ -1,7 +1,7 @@
 ---
-title: reddit-mcp started answering
-link: https://neuronto.com/publishers/nicholas1990
-published: '2026-11-28'
+title: epo-ops-mcp started answering
+link: https://neuronto.com/publishers/iu3qez
+published: '2026-12-06'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto
 domain: neuronto.com

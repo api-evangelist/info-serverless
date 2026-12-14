@@ -1,6 +1,6 @@
 ---
-title: FilterBlade MCP started answering
-link: https://neuronto.com/publishers/gafgafgaf5612
+title: codex-computer-use-mcp started answering
+link: https://neuronto.com/publishers/prometheorhq
 published: '2026-12-06'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto

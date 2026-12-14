@@ -1,6 +1,6 @@
 ---
-title: drama-forge-mcp started answering
-link: https://neuronto.com/publishers/instl999
+title: epo-ops-mcp started answering
+link: https://neuronto.com/publishers/iu3qez
 published: '2026-12-06'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto

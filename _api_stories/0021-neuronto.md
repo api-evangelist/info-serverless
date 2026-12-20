@@ -1,6 +1,6 @@
 ---
-title: io.github.juh5ng/k-data-mcp started answering
-link: https://neuronto.com/publishers/io.github.juh5ng
+title: epo-ops-mcp started answering
+link: https://neuronto.com/publishers/iu3qez
 published: '2026-12-06'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto

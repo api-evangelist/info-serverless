@@ -1,6 +1,6 @@
 ---
-title: Camoufox MCP started answering
-link: https://neuronto.com/publishers/t33n-software
+title: u1-mcp started answering
+link: https://neuronto.com/publishers/pimvanoerle
 published: '2026-11-28'
 provider: neuronto
 repo: https://github.com/api-evangelist/neuronto
